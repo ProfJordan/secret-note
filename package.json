@@ -1,0 +1,27 @@
+{
+  "name": "secret-note",
+  "version": "1.0.0",
+  "description": "A secure, self-destructing note sharing application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "setup-db": "node db-setup.js"
+  },
+  "keywords": [
+    "secret",
+    "note",
+    "encryption",
+    "self-destruct"
+  ],
+  "author": "Jordan Halliday",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.1",
+    "tweetnacl": "^1.0.3",
+    "tweetnacl-util": "^0.15.1"
+  },
+  "devDependencies": {}
+}
