@@ -1,4 +1,3 @@
-
 # Secret Note
 
 ## Description 
@@ -281,6 +280,7 @@ Contributions are welcome! Please feel free to fork the repository, make changes
 ## Author
 
 - [@ProfJordan](https://www.github.com/ProfJordan)
+- [secretnot.es](https://secretnot.es/)
 
 ## License
 
@@ -295,3 +295,15 @@ Contributions are welcome! Please feel free to fork the repository, make changes
 - [ ]   Add Password Protection
 
 Password Protection Option would add an additional security layer. The user would need to provide the note link and then enter a password to access it.
+
+## ⚠️ Security Notice
+
+This is a **proof of concept** application for educational purposes only.
+**NOT SUITABLE FOR PRODUCTION**. 
+
+Security considerations:
+- Uses a hardcoded salt for key derivation (compromises custom salt functionality)
+- No rate limiting or DDoS protection
+- Not recommended for sensitive data on public networks
+
+

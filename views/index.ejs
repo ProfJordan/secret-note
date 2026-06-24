@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
     <link href="/static/favicon.ico" rel="icon">
     <link href="/static/styles.css" rel="stylesheet">
 </head>
+
 <body>
     <nav class="navbar navbar-expand-lg navbar-info bg-info fixed-top">
         <div class="container">
@@ -31,7 +33,7 @@
 
     <div class="container mt-5">
         <h2>Create a New Secret Note</h2>
-        
+
         <form method="POST">
             <div class="form-group">
                 <label for="message">Message:</label>
@@ -40,7 +42,8 @@
 
             <div class="form-group mt-2 mb-2">
                 <label for="salt">Custom Salt (optional):</label>
-                <input type="text" class="form-control" id="salt" name="salt" placeholder="Enter a custom salt to encrypt the note" />
+                <input type="text" class="form-control" id="salt" name="salt"
+                    placeholder="Enter a custom salt to encrypt the note" />
             </div>
 
             <button type="submit" class="btn btn-primary mt-2">Submit</button>
@@ -49,8 +52,10 @@
 
     <footer class="bg-light text-center text-lg-start fixed-bottom">
         <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
-            © 2024 <a class="text-dark-emphasis" href="https://github.com/ProfJordan/secret-note">Secret Note</a> – Created by <a class="text-dark" href="https://jordanhalliday.me">Jordan Halliday</a>
+            © 2024 <a class="text-dark-emphasis" href="https://github.com/ProfJordan/secret-note">Secret Note</a> –
+            Created by <a class="text-dark" href="https://jordanhalliday.me">Jordan Halliday</a>
         </div>
     </footer>
 </body>
+
 </html>

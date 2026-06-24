@@ -1,6 +1,6 @@
 # Secret Note - Node.js Version
 
-A modern Node.js implementation of the Secret Note application - a secure, self-destructing note sharing service.
+A modern Node.js implementation of the [Secret Note](https://github.com/ProfJordan/secret-note) application - a secure, self-destructing note sharing service.
 
 ## Migration from Flask to Node.js
 
@@ -206,11 +206,34 @@ npm install
 npm audit fix
 ```
 
+## Contributing
+
+Contributions are welcome! Please feel free to fork the repository, make changes, and submit a pull request. If you have any suggestions or issues, please post them in the issues section of the GitHub repository.
+
+## Author
+
+- [@ProfJordan](https://www.github.com/ProfJordan)
+- [secretnot.es](https://secretnot.es/)
+
 ## License
 
-MIT
+[![Creative Commons Attribution-ShareAlike (CC BY-SA 4.0)](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-sa.png)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+[Creative Commons Attribution-ShareAlike (CC BY-SA 4.0) ](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Credits
 
-- Original Flask version by Jordan Halliday
+- Conversion of the original [Secret Note](https://github.com/ProfJordan/secret-note) Flask version by Jordan Halliday [@ProfJordan](https://www.github.com/ProfJordan)
 - Node.js conversion maintains feature parity with the original application
+
+## ⚠️ Security Notice
+
+This is a **proof of concept** application for educational purposes only.
+**NOT SUITABLE FOR PRODUCTION**. 
+
+Security considerations:
+- Uses a hardcoded salt for key derivation (compromises custom salt functionality)
+- No rate limiting or DDoS protection
+- Not recommended for sensitive data on public networks
+
+
