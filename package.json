@@ -17,11 +17,11 @@
   "author": "Jordan Halliday",
   "license": "MIT",
   "dependencies": {
+    "ejs": "^3.1.10",
     "express": "^4.18.2",
     "sqlite3": "^5.1.6",
-    "uuid": "^9.0.1",
     "tweetnacl": "^1.0.3",
-    "tweetnacl-util": "^0.15.1"
-  },
-  "devDependencies": {}
+    "tweetnacl-util": "^0.15.1",
+    "uuid": "^9.0.1"
+  }
 }
